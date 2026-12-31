@@ -138,3 +138,26 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]ceneDependencyCache*
 
 .DS_Store
+
+# Unity projects under the homework folder
+/Game deign HW/*/[Ll]ibrary/
+/Game deign HW/*/[Tt]emp/
+/Game deign HW/*/[Oo]bj/
+/Game deign HW/*/[Bb]uild/
+/Game deign HW/*/[Ll]ogs/
+/Game deign HW/*/[Uu]ser[Ss]ettings/
+/Game deign HW/*/[Mm]emory[Cc]aptures/
+/Game deign HW/*/[Rr]ecordings/
+/Game deign HW/*/ServerData/
+/Game deign HW/*/UIElementsSchema/
+.vscode/
+.idea/
+.DS_Store
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pfx
+/ConnectUnity.command
+/Game deign HW/*/[Bb]uilds/
